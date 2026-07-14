@@ -18,9 +18,9 @@
     <properties>
 		<springboot-version>2.2.6.RELEASE</springboot-version>
 		<spring-version>5.2.9.RELEASE</spring-version>
-		<kafka-version>2.4.0</kafka-version>
+		<kafka-version>3.7.2</kafka-version>
 		<maven-compiler-version>3.8.1</maven-compiler-version>
-		<jackson-version>2.10.3</jackson-version>
+		<jackson-version>2.15.0</jackson-version>
     </properties>
 
 	<dependencyManagement>
@@ -86,7 +86,7 @@
 			<dependency>
 				<groupId>junit</groupId>
 				<artifactId>junit</artifactId>
-				<version>4.13</version>
+				<version>4.13.1</version>
 				<scope>test</scope>
 			</dependency>
 
